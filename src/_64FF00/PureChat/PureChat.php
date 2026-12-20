@@ -181,6 +181,12 @@ class PureChat extends PluginBase
         $valueArgs = $args;
         if(count($args) >= 2)
         {
+            if(!Player::isValidUserName($args[0]))
+            {
+                $sender->sendMessage(TextFormat::RED . self::MAIN_PREFIX . " " . $this->getMessage("cmds.$node.player_not_found", $args[0]));
+                return;
+            }
+
             try
             {
                 $target = $this->purePerms->getPlayer($args[0]);
