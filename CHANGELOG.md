@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1.1
+
+- Reject invalid player targets for prefix and suffix commands.
+- Correct prefix and suffix messages sent to target players.
+- Add the `/setnametag` command for group nametag formats.
+
 ## 2.1.0 - maintained API 5 baseline
 
 - Continued the original PureChat plugin under NhanAZ-Plugins.
