@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import tempfile
@@ -15,6 +16,12 @@ pureperms = Path(os.environ["PUREPERMS_PHAR"]).resolve()
 purechat = Path(os.environ["PURECHAT_PHAR"]).resolve()
 php_binary = os.environ.get("PHP_BIN", "php")
 expected_server_commit = "b16cc69974d4e805d21e6328ab77c0e17cd7116d"
+manifest = Path(__file__).resolve().parents[1] / "plugin.yml"
+manifest_text = manifest.read_text(encoding="utf-8")
+version_match = re.search(r"(?m)^version:\s*([^\s#]+)", manifest_text)
+if version_match is None:
+    raise RuntimeError("PureChat plugin.yml does not declare a version")
+purechat_version = version_match.group(1)
 
 if not (source / "src" / "PocketMine.php").is_file() or not (source / "vendor" / "autoload.php").is_file():
     raise RuntimeError("Pinned Axolotl-PM API-floor source and Composer dependencies are required")
@@ -135,7 +142,7 @@ with tempfile.TemporaryDirectory(prefix="purechat-runtime-", dir=os.environ.get(
         "plugin_sha256": hashes,
         "server_ready": ready,
         "pureperms_enabled": "Enabling PurePerms v2.1.0" in content,
-        "purechat_enabled": "Enabling PureChat v2.1.0" in content,
+        "purechat_enabled": f"Enabling PureChat v{purechat_version}" in content,
         "pureperms_language_selected": "Đã chọn ngôn ngữ PurePerms là 'vie'." in content,
         "purechat_language_selected": "Đã chọn ngôn ngữ PureChat là 'vie'." in content,
         "ppinfo": "Bạn đang sử dụng PurePerms v2.1.0 của 64FF00." in content,
