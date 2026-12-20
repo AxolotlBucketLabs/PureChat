@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "%var0% grubu mevcut değil."
     world_not_exist: "Geçersiz dünya adı."
     success: "Grubun sohbet formatı %var0% olarak ayarlandı."
+  setnametag:
+    usage: "Kullanım: /setnametag <grup> <dünya> <etiket adı>"
+    group_not_exist: "%var0% grubu mevcut değil."
+    world_not_exist: "Geçersiz dünya adı."
+    success: "Grubun etiket adı %var0% olarak ayarlandı."
   setprefix:
     player_only: "Bu komut yalnızca oyun içinde kullanılabilir."
     usage: "Kullanım: /setprefix <önek> veya /setprefix <oyuncu> <önek>"

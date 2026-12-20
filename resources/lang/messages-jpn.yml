@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "グループ %var0% は存在しません。"
     world_not_exist: "無効なワールド名です。"
     success: "グループのチャット形式を %var0% に設定しました。"
+  setnametag:
+    usage: "使用法: /setnametag <グループ> <ワールド> <ネームタグ>"
+    group_not_exist: "グループ %var0% は存在しません。"
+    world_not_exist: "無効なワールド名です。"
+    success: "グループのネームタグを %var0% に設定しました。"
   setprefix:
     player_only: "このコマンドはゲーム内でのみ使用できます。"
     usage: "使用法: /setprefix <プレフィックス> または /setprefix <プレイヤー> <プレフィックス>"

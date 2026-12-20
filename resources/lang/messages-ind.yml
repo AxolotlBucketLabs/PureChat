@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "Grup %var0% tidak ada."
     world_not_exist: "Nama dunia tidak valid."
     success: "Format chat grup diatur menjadi %var0%."
+  setnametag:
+    usage: "Penggunaan: /setnametag <grup> <dunia> <nametag>"
+    group_not_exist: "Grup %var0% tidak ada."
+    world_not_exist: "Nama dunia tidak valid."
+    success: "Nametag grup diatur menjadi %var0%."
   setprefix:
     player_only: "Perintah ini hanya dapat digunakan di dalam game."
     usage: "Penggunaan: /setprefix <prefix> atau /setprefix <pemain> <prefix>"

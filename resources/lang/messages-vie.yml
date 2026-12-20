@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "Group %var0% không tồn tại."
     world_not_exist: "Tên thế giới không hợp lệ."
     success: "Bạn đã đặt định dạng chat của group thành %var0%."
+  setnametag:
+    usage: "Cách dùng: /setnametag <group> <world> <nametag>"
+    group_not_exist: "Group %var0% không tồn tại."
+    world_not_exist: "Tên thế giới không hợp lệ."
+    success: "Bạn đã đặt nametag của group thành %var0%."
   setprefix:
     player_only: "Lệnh này chỉ có thể được sử dụng trong game."
     usage: "Cách dùng: /setprefix <prefix> hoặc /setprefix <player> <prefix>"

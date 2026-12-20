@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "Група %var0% не існує."
     world_not_exist: "Некоректна назва світу."
     success: "Формат чату групи встановлено: %var0%."
+  setnametag:
+    usage: "Використання: /setnametag <група> <світ> <тег імені>"
+    group_not_exist: "Група %var0% не існує."
+    world_not_exist: "Некоректна назва світу."
+    success: "Тег імені групи встановлено: %var0%."
   setprefix:
     player_only: "Цю команду можна використовувати лише в грі."
     usage: "Використання: /setprefix <префікс> або /setprefix <гравець> <префікс>"

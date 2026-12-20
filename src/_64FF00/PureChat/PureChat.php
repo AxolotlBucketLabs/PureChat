@@ -121,6 +121,38 @@ class PureChat extends PluginBase
                 $sender->sendMessage(TextFormat::GREEN . self::MAIN_PREFIX . " " . $this->getMessage("cmds.setformat.success", $chatFormat));
                 break;
 
+            case "setnametag":
+                if(count($args) < 3)
+                {
+                    $sender->sendMessage(TextFormat::GREEN . self::MAIN_PREFIX . " " . $this->getMessage("cmds.setnametag.usage"));
+                    return true;
+                }
+
+                $group = $this->purePerms->getGroup($args[0]);
+                if($group === null)
+                {
+                    $sender->sendMessage(TextFormat::RED . self::MAIN_PREFIX . " " . $this->getMessage("cmds.setnametag.group_not_exist", $args[0]));
+                    return true;
+                }
+
+                $WorldName = null;
+                if($args[1] !== "null" && $args[1] !== "global")
+                {
+                    $World = $this->getServer()->getWorldManager()->getWorldByName($args[1]);
+                    if($World === null)
+                    {
+                        $sender->sendMessage(TextFormat::RED . self::MAIN_PREFIX . " " . $this->getMessage("cmds.setnametag.world_not_exist"));
+                        return true;
+                    }
+
+                    $WorldName = $World->getDisplayName();
+                }
+
+                $nameTag = implode(" ", array_slice($args, 2));
+                $this->setOriginalNametag($group, $nameTag, $WorldName);
+                $sender->sendMessage(TextFormat::GREEN . self::MAIN_PREFIX . " " . $this->getMessage("cmds.setnametag.success", $nameTag));
+                break;
+
             case "setprefix":
             case "giveprefix":
                 $this->handlePrefixCommand($sender, $args, false);

@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "Le groupe %var0% n'existe pas."
     world_not_exist: "Nom de monde invalide."
     success: "Le format du chat du groupe est maintenant %var0%."
+  setnametag:
+    usage: "Utilisation : /setnametag <groupe> <monde> <nom affiché>"
+    group_not_exist: "Le groupe %var0% n'existe pas."
+    world_not_exist: "Nom de monde invalide."
+    success: "Le nom affiché du groupe est maintenant %var0%."
   setprefix:
     player_only: "Cette commande est utilisable uniquement en jeu."
     usage: "Utilisation : /setprefix <préfixe> ou /setprefix <joueur> <préfixe>"

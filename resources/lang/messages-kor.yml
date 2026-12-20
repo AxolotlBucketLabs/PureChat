@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "%var0% 그룹이 존재하지 않습니다."
     world_not_exist: "잘못된 월드 이름입니다."
     success: "그룹의 채팅 형식을 %var0%로 설정했습니다."
+  setnametag:
+    usage: "사용법: /setnametag <그룹> <월드> <네임태그>"
+    group_not_exist: "%var0% 그룹이 존재하지 않습니다."
+    world_not_exist: "잘못된 월드 이름입니다."
+    success: "그룹의 네임태그를 %var0%로 설정했습니다."
   setprefix:
     player_only: "이 명령어는 게임 안에서만 사용할 수 있습니다."
     usage: "사용법: /setprefix <접두사> 또는 /setprefix <플레이어> <접두사>"

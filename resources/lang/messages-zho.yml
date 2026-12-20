@@ -7,6 +7,11 @@ cmds:
     group_not_exist: "组 %var0% 不存在。"
     world_not_exist: "世界名称无效。"
     success: "已将组的聊天格式设置为 %var0%。"
+  setnametag:
+    usage: "用法：/setnametag <组> <世界> <姓名标签>"
+    group_not_exist: "组 %var0% 不存在。"
+    world_not_exist: "世界名称无效。"
+    success: "已将组的姓名标签设置为 %var0%。"
   setprefix:
     player_only: "此命令只能在游戏中使用。"
     usage: "用法：/setprefix <前缀> 或 /setprefix <玩家> <前缀>"
