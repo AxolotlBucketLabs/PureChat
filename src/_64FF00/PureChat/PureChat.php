@@ -206,7 +206,7 @@ class PureChat extends PluginBase
         else
             $this->setPrefix($value, $target, $worldName);
 
-        $message = $target === $sender ? $this->getMessage("cmds.$node.success", $value) : $this->getMessage("cmds.$node.target_success", $value, $target->getName());
+        $message = $target === $sender ? $this->getMessage("cmds.$node.success", $value) : $this->getMessage("cmds.$node.target_success", $target->getName(), $value);
         $sender->sendMessage(TextFormat::GREEN . self::MAIN_PREFIX . " " . $message);
     }
 
